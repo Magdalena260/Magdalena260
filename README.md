@@ -1,12 +1,10 @@
 
-<h1 align="center">Hi, I'm Magdalena</h1>
+<h1 align="center">Hallo, ich bin Magdalena 👋</h1>
 
-<h3 align="center">
-Design meets Development
-</h3>
+<h3 align="center">Design meets Development</h3>
 
 <p align="center">
-Product & Surface Designer | Design & Development | Fullstack Development
+Produktdesign | Oberflächenentwicklung | Fullstack Development
 </p>
 
 <p align="center">
@@ -20,102 +18,96 @@ Product & Surface Designer | Design & Development | Fullstack Development
 
 ---
 
-## About me
+## Über mich
 
-I combine 13 years of professional experience in textile,
-product and surface design with modern web development
-technologies.
+Ich verbinde 13 Jahre Berufserfahrung im Produkt-,
+Textil- und Oberflächendesign mit modernen Technologien
+der Webentwicklung.
 
-My professional background includes textile collection
-development, technical surface design, engraving development,
-seamless pattern creation and team leadership.
+Meine Leidenschaft liegt in der Verbindung von
+Kreativität, Materialien, Technologie und Innovation.
 
-I am passionate about connecting creativity, materials,
-technology and digital innovation.
-
-My experience enables me to approach projects from both
-a creative and a technical perspective.
+Durch meine Erfahrung in der Produktentwicklung,
+Teamleitung und interdisziplinären Zusammenarbeit
+betrachte ich Projekte sowohl aus gestalterischer
+als auch aus technischer Perspektive.
 
 ---
 
-## Professional Journey
+## Beruflicher Werdegang
 
-### 2013 | Bachelor of Arts – Product Design
+### 2013 | Bachelor of Arts – Produktdesign
 
-Hochschule Niederrhein – University of Applied Sciences.
+Hochschule Niederrhein
 
-### 2013–2017 | Textile Designer
+### 2013–2017 | Textildesignerin
 
-Working as a designer in the textile industry and
-a textile design agency.
+Tätigkeit als Designerin in einer Textilagentur.
 
-- Textile and home textile design
-- Collection development
-- Seamless pattern and repeat design
-- Color and material concepts
-- Trend research and moodboards
-- Packaging, labels and hangtags
-- Catalog design and product presentations
-- International trade fairs
+- Textil- und Heimtextildesign
+- Kollektionsentwicklung
+- Musterentwicklung und Rapportierung
+- Farb- und Materialkonzepte
+- Trendrecherche und Moodboards
+- Verpackungsdesign, Etiketten und Hangtags
+- Kataloggestaltung und Produktpräsentationen
+- Internationale Fachmessen
 
-### 2018–2025 | Designer – Design & Development
+### 2018–2025 | Designerin – Design & Development
 
-J. & F. Krüth GmbH
+Schwerpunkt auf der technischen Oberflächenentwicklung,
+Gravurentwicklung und Rapportierung von Strukturen
+für unterschiedlichste Kunststoffbauteile.
 
-Specializing in technical surface design, engraving
-development and seamless texture mapping for a wide
-range of injection-molded plastic components.
+- Entwicklung technischer Oberflächenstrukturen
+- Narben- und Gravurentwicklung
+- Rapportierung von Oberflächenstrukturen
+- Anpassung von Strukturen an Bauteilgeometrien
+- Oberflächen für Automotive und Konsumgüter
+- Entwicklung natürlicher und technischer Strukturen
+- Laser- und Ätzgravurtechnologien
+- Materialbezogene Oberflächenentwicklung
+- Produktionskoordination und Qualitätssicherung
+- Internationale Lieferantenkommunikation
 
-- Technical surface and grain development
-- Engraving development for plastic components
-- Seamless texture and repeat pattern development
-- Adaptation of surface structures to component geometries
-- Surface design for automotive and consumer products
-- Development of natural and technical textures
-- Laser and chemical engraving technologies
-- Material-specific surface development
-- Production coordination and quality control
-- International customer and supplier communication
+### 2019–2025 | Teamleitung Druckteam
 
-### 2019–2025 | Team Lead – Printing Team
-
-Additional leadership responsibilities within
+Zusätzliche Verantwortung innerhalb des Bereichs
 Design & Development.
 
-- Team coordination and task allocation
-- Production planning and workflow coordination
-- Quality assurance and approval processes
-- Cross-functional collaboration
-- Communication between design and production
-- Process optimization
+- Teamkoordination und Aufgabenverteilung
+- Produktions- und Prozesskoordination
+- Qualitätskontrolle und Freigabeprozesse
+- Abteilungsübergreifende Zusammenarbeit
+- Schnittstelle zwischen Design und Produktion
+- Prozessoptimierung
 
 ### 2026 | Fullstack Development
 
-Professional training at Developer Akademie.
+Berufliche Weiterbildung an der Developer Akademie.
 
 - Frontend Development
 - Backend Development
-- REST API Development
-- Relational Databases
-- Automated Testing
-- Server Configuration and Deployment
+- REST-API-Entwicklung
+- Relationale Datenbanken
+- Automatisierte Tests
+- Serverkonfiguration und Deployment
 
 ---
 
-## Design & Development Skills
+## Design & Produktentwicklung
 
-- Product Design
-- Textile Design
-- Technical Surface Design
-- Engraving Development
-- Seamless Patterns & Texture Mapping
+- Produktdesign
+- Textildesign
+- Technische Oberflächenentwicklung
+- Gravurentwicklung und Rapportierung
 - Color, Material & Finish (CMF)
-- Trend Research
-- Collection Development
+- Trend- und Zukunftsrecherche
+- Kollektionsentwicklung
 - Packaging & Graphic Design
-- Project Coordination
-- Team Leadership
-- Cross-functional Collaboration
+- Projektmanagement
+- Teamleitung
+- Schnittstellenmanagement
 
 ---
 
@@ -152,35 +144,35 @@ Professional training at Developer Akademie.
 
 ---
 
-## Selected Backend Projects
+## Ausgewählte Backend-Projekte
 
-| Project | Description |
+| Projekt | Beschreibung |
 |---|---|
-| KanMind | Kanban task management with REST API |
-| Coderr | Marketplace for digital services |
-| Quizly | AI-powered quiz generation |
-| Videoflix | Video streaming backend |
+| KanMind | Kanban-Anwendung zur Aufgabenverwaltung mit REST-API |
+| Coderr | Online-Marktplatz für digitale Dienstleistungen |
+| Quizly | KI-gestützte Quizgenerierung |
+| Videoflix | Backend einer Video-Streaming-Plattform |
 
-### Live Application
+### Live-Anwendung
 
 [KanMind – Live Demo](https://kanmind.magdalenalaurisch.de)
 
-### Personal Portfolio
+### Persönliches Portfolio
 
 [magdalenalaurisch.de](https://magdalenalaurisch.de)
 
 ---
 
-## My Interests
+## Meine Interessen
 
-- Design & Technology
-- Digital Product Development
-- Material & Surface Innovation
-- Artificial Intelligence
+- Verbindung von Design und Technologie
+- Digitale Produktentwicklung
+- Material- und Oberflächeninnovation
+- Künstliche Intelligenz
 - User Experience & User Interfaces
-- Digital Product Databases
-- Process Optimization
-- Trend & Future Research
+- Digitale Produktdatenbanken
+- Prozessoptimierung
+- Trend- und Zukunftsforschung
 
 ---
 
