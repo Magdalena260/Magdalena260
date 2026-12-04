@@ -89,9 +89,11 @@ Tätigkeit als Designerin in einer Textilagentur.
 - Kataloggestaltung und Produktpräsentationen
 - Internationale Fachmessen
 
-### 2013 | Bachelor of Arts – Produktdesign
+### 2013 | Abschluss als Bachelor of Arts – Produktdesign
 
 Hochschule Niederrhein
+
+Krefeld
 
 ---
 
