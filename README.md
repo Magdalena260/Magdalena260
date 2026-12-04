@@ -1,5 +1,5 @@
 
-<h1 align="center">Hallo, ich bin Magdalena</h1>
+<h1 align="center">Hallo, ich bin Magdalena 👋</h1>
 
 <h3 align="center">Design meets Development</h3>
 
@@ -36,22 +36,28 @@ als auch aus technischer Perspektive.
 
 ## Beruflicher Werdegang
 
-### 2013 | Bachelor of Arts – Produktdesign
+### 2026 | Fullstack Development
 
-Hochschule Niederrhein
+Berufliche Weiterbildung an der Developer Akademie.
 
-### 2013–2017 | Textildesignerin
+- Frontend Development
+- Backend Development
+- REST-API-Entwicklung
+- Relationale Datenbanken
+- Automatisierte Tests
+- Serverkonfiguration und Deployment
 
-Tätigkeit als Designerin in einer Textilagentur.
+### 2019–2025 | Teamleitung Druckteam
 
-- Textil- und Heimtextildesign
-- Kollektionsentwicklung
-- Musterentwicklung und Rapportierung
-- Farb- und Materialkonzepte
-- Trendrecherche und Moodboards
-- Verpackungsdesign, Etiketten und Hangtags
-- Kataloggestaltung und Produktpräsentationen
-- Internationale Fachmessen
+Zusätzliche Verantwortung innerhalb des Bereichs
+Design & Development.
+
+- Teamkoordination und Aufgabenverteilung
+- Produktions- und Prozesskoordination
+- Qualitätskontrolle und Freigabeprozesse
+- Abteilungsübergreifende Zusammenarbeit
+- Schnittstelle zwischen Design und Produktion
+- Prozessoptimierung
 
 ### 2018–2025 | Designerin – Design & Development
 
@@ -70,28 +76,22 @@ für unterschiedlichste Kunststoffbauteile.
 - Produktionskoordination und Qualitätssicherung
 - Internationale Lieferantenkommunikation
 
-### 2019–2025 | Teamleitung Druckteam
+### 2013–2017 | Textildesignerin
 
-Zusätzliche Verantwortung innerhalb des Bereichs
-Design & Development.
+Tätigkeit als Designerin in einer Textilagentur.
 
-- Teamkoordination und Aufgabenverteilung
-- Produktions- und Prozesskoordination
-- Qualitätskontrolle und Freigabeprozesse
-- Abteilungsübergreifende Zusammenarbeit
-- Schnittstelle zwischen Design und Produktion
-- Prozessoptimierung
+- Textil- und Heimtextildesign
+- Kollektionsentwicklung
+- Musterentwicklung und Rapportierung
+- Farb- und Materialkonzepte
+- Trendrecherche und Moodboards
+- Verpackungsdesign, Etiketten und Hangtags
+- Kataloggestaltung und Produktpräsentationen
+- Internationale Fachmessen
 
-### 2026 | Fullstack Development
+### 2013 | Bachelor of Arts – Produktdesign
 
-Berufliche Weiterbildung an der Developer Akademie.
-
-- Frontend Development
-- Backend Development
-- REST-API-Entwicklung
-- Relationale Datenbanken
-- Automatisierte Tests
-- Serverkonfiguration und Deployment
+Hochschule Niederrhein
 
 ---
 
@@ -181,3 +181,4 @@ Berufliche Weiterbildung an der Developer Akademie.
   <br>
   <i>Creativity meets technology. Ideas become solutions.</i>
 </p>
+
