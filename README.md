@@ -1,5 +1,5 @@
 
-<h1 align="center">Hallo, ich bin Magdalena 👋</h1>
+<h1 align="center">Hallo, ich bin Magdalena</h1>
 
 <h3 align="center">Design meets Development</h3>
 
