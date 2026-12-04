@@ -1,12 +1,12 @@
 
-<h1 align="center">Hi, ich bin Magdalena 👋</h1>
+<h1 align="center">Hi, I'm Magdalena 👋</h1>
 
 <h3 align="center">
 Design meets Development
 </h3>
 
 <p align="center">
-Product Design · Surface Design · Fullstack Development
+Product & Surface Designer | Design & Development | Fullstack Development
 </p>
 
 <p align="center">
@@ -22,28 +22,102 @@ Product Design · Surface Design · Fullstack Development
 
 ## About me
 
-Ich verbinde 13 Jahre Berufserfahrung im Produkt-, Textil-
-und Oberflächendesign mit modernen Technologien
-der Webentwicklung.
+I combine 13 years of professional experience in textile,
+product and surface design with modern web development
+technologies.
 
-Mein besonderes Interesse liegt in der Verbindung
-von Design, Materialien, Innovation und digitalen
-Anwendungen.
+My professional background includes textile collection
+development, technical surface design, engraving development,
+seamless pattern creation and team leadership.
 
-Durch meine Erfahrung in der Produktentwicklung,
-Teamkoordination und interdisziplinären Zusammenarbeit
-betrachte ich Projekte sowohl aus gestalterischer
-als auch aus technischer Perspektive.
+I am passionate about connecting creativity, materials,
+technology and digital innovation.
 
-## Design & Product Development
+My experience enables me to approach projects from both
+a creative and a technical perspective.
 
-- Bachelor of Arts – Produktdesign
-- Surface & Textile Design
+---
+
+## Professional Journey
+
+### 2013 | Bachelor of Arts – Product Design
+
+Hochschule Niederrhein – University of Applied Sciences.
+
+### 2013–2017 | Textile Designer
+
+Working as a designer in the textile industry and
+a textile design agency.
+
+- Textile and home textile design
+- Collection development
+- Seamless pattern and repeat design
+- Color and material concepts
+- Trend research and moodboards
+- Packaging, labels and hangtags
+- Catalog design and product presentations
+- International trade fairs
+
+### 2018–2025 | Designer – Design & Development
+
+J. & F. Krüth GmbH
+
+Specializing in technical surface design, engraving
+development and seamless texture mapping for a wide
+range of injection-molded plastic components.
+
+- Technical surface and grain development
+- Engraving development for plastic components
+- Seamless texture and repeat pattern development
+- Adaptation of surface structures to component geometries
+- Surface design for automotive and consumer products
+- Development of natural and technical textures
+- Laser and chemical engraving technologies
+- Material-specific surface development
+- Production coordination and quality control
+- International customer and supplier communication
+
+### 2019–2025 | Team Lead – Printing Team
+
+Additional leadership responsibilities within
+Design & Development.
+
+- Team coordination and task allocation
+- Production planning and workflow coordination
+- Quality assurance and approval processes
+- Cross-functional collaboration
+- Communication between design and production
+- Process optimization
+
+### 2026 | Fullstack Development
+
+Professional training at Developer Akademie.
+
+- Frontend Development
+- Backend Development
+- REST API Development
+- Relational Databases
+- Automated Testing
+- Server Configuration and Deployment
+
+---
+
+## Design & Development Skills
+
+- Product Design
+- Textile Design
+- Technical Surface Design
+- Engraving Development
+- Seamless Patterns & Texture Mapping
 - Color, Material & Finish (CMF)
-- Trend Research & Moodboards
+- Trend Research
+- Collection Development
 - Packaging & Graphic Design
-- Product Development
-- Project Management & Team Coordination
+- Project Coordination
+- Team Leadership
+- Cross-functional Collaboration
+
+---
 
 ## Design Tools
 
@@ -64,7 +138,7 @@ als auch aus technischer Perspektive.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-A30000?style=for-the-badge)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
@@ -74,6 +148,7 @@ als auch aus technischer Perspektive.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
 
 ---
 
@@ -81,25 +156,36 @@ als auch aus technischer Perspektive.
 
 | Project | Description |
 |---|---|
-| [KanMind](https://github.com/Magdalena260/Kanmind-APP) | Kanban task management with REST API |
-| [Coderr](https://github.com/Magdalena260/Coderr) | Marketplace for digital services |
-| [Quizly](https://github.com/Magdalena260/quizly) | AI-powered quiz generation |
-| [Videoflix](https://github.com/Magdalena260/videoflix) | Video streaming backend |
+| KanMind | Kanban task management with REST API |
+| Coderr | Marketplace for digital services |
+| Quizly | AI-powered quiz generation |
+| Videoflix | Video streaming backend |
 
-### Live Demo
+### Live Application
 
-[KanMind – Live Application](https://kanmind.magdalenalaurisch.de/pages/auth/login.html)
+[KanMind – Live Demo](https://kanmind.magdalenalaurisch.de)
+
+### Personal Portfolio
+
+[magdalenalaurisch.de](https://magdalenalaurisch.de)
 
 ---
 
-## Education
+## My Interests
 
-- Bachelor of Arts – Produktdesign
-- Frontend Development – Developer Akademie, 2026
-- Backend Development – Developer Akademie, 2026
+- Design & Technology
+- Digital Product Development
+- Material & Surface Innovation
+- Artificial Intelligence
+- User Experience & User Interfaces
+- Digital Product Databases
+- Process Optimization
+- Trend & Future Research
 
 ---
 
 <p align="center">
+  <b>Design meets Development.</b>
+  <br>
   <i>Creativity meets technology. Ideas become solutions.</i>
 </p>
